@@ -1,0 +1,302 @@
+[
+  {
+    "key": "movies|映画ちいかわ人魚の島のひみつ|2026-07-24|",
+    "genre": "movies",
+    "title": "映画ちいかわ 人魚の島のひみつ",
+    "date": "2026-07-24",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|映画名探偵プリキュア不思議な庭と2人の秘密|2026-09-18|",
+    "genre": "movies",
+    "title": "映画名探偵プリキュア！不思議な庭と2人の秘密",
+    "date": "2026-09-18",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|青春ブタ野郎はディアフレンドの夢を見ない|2026-10-16|",
+    "genre": "movies",
+    "title": "青春ブタ野郎はディアフレンドの夢を見ない",
+    "date": "2026-10-16",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|楽園追放心のレゾナンス|2026-11-13|",
+    "genre": "movies",
+    "title": "楽園追放 心のレゾナンス",
+    "date": "2026-11-13",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|ラブルクルーinシアター2026|2026-11-20|",
+    "genre": "movies",
+    "title": "ラブル＆クルー IN シアター 2026",
+    "date": "2026-11-20",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|装甲騎兵ボトムズ灰色の魔女|2026-11-20|",
+    "genre": "movies",
+    "title": "装甲騎兵ボトムズ 灰色の魔女",
+    "date": "2026-11-20",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|魔法使いの夜|2026-11-20|",
+    "genre": "movies",
+    "title": "魔法使いの夜",
+    "date": "2026-11-20",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|映画タコピーの原罪ありがとうまた明日|2026-11-27|",
+    "genre": "movies",
+    "title": "映画『タコピーの原罪 -ありがとう、また明日-』",
+    "date": "2026-11-27",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|ビリーと魔法のはじまり|2026-12-04|",
+    "genre": "movies",
+    "title": "ビリーと魔法のはじまり",
+    "date": "2026-12-04",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|レイガン|2026-12-04|",
+    "genre": "movies",
+    "title": "レイ・ガン",
+    "date": "2026-12-04",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|劇場版薬屋のひとりごと亡妃の秘宝|2026-12-11|",
+    "genre": "movies",
+    "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+    "date": "2026-12-11",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダム閃光のハサウェイキルケーの魔女リテイク版|2026-12-11|",
+    "genre": "movies",
+    "title": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 リテイク版",
+    "date": "2026-12-11",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|grotesqqqueグロテスク|2026-12-18|",
+    "genre": "movies",
+    "title": "GROTESQQQUE グロテスク",
+    "date": "2026-12-18",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|さよなら銀河鉄道999アンドロメダ終着駅4kリマスター版|2026-12-18|",
+    "genre": "movies",
+    "title": "さよなら銀河鉄道999 アンドロメダ終着駅 4Kリマスター版",
+    "date": "2026-12-18",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|映画ひつじのショーンかぼちゃ畑の怪物|2026-12-18|",
+    "genre": "movies",
+    "title": "映画 ひつじのショーン かぼちゃ畑の怪物！",
+    "date": "2026-12-18",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|リズと青い鳥|2026-12-25|",
+    "genre": "movies",
+    "title": "リズと青い鳥",
+    "date": "2026-12-25",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|文豪ストレイドッグスdeadapple|2026-12-25|",
+    "genre": "movies",
+    "title": "文豪ストレイドッグス DEAD APPLE",
+    "date": "2026-12-25",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|映画聲の形|2026-12-25|",
+    "genre": "movies",
+    "title": "映画『聲の形』",
+    "date": "2026-12-25",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダムseeddestinyスペシャルエディションそれぞれの剣hdリマスター|2026-12-25|",
+    "genre": "movies",
+    "title": "機動戦士ガンダムSEED DESTINY スペシャルエディション それぞれの剣 HDリマスター",
+    "date": "2026-12-25",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダムseeddestinyスペシャルエディション砕かれた世界hdリマスター|2026-12-25|",
+    "genre": "movies",
+    "title": "機動戦士ガンダムSEED DESTINY スペシャルエディション 砕かれた世界 HDリマスター",
+    "date": "2026-12-25",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|映画ノーマンザスノーマンこどもたちのひとつ星|2027-01-01|",
+    "genre": "movies",
+    "title": "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～",
+    "date": "2027-01-01",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダムseeddestinyスペシャルエディションiii運命の業火hdリマスター|2027-01-01|",
+    "genre": "movies",
+    "title": "機動戦士ガンダムSEED DESTINY スペシャルエディションIII 運命の業火 HDリマスター",
+    "date": "2027-01-01",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダムseeddestinyスペシャルエディションiv自由の代償hdリマスター|2027-01-01|",
+    "genre": "movies",
+    "title": "機動戦士ガンダムSEED DESTINY スペシャルエディションIV 自由の代償 HDリマスター",
+    "date": "2027-01-01",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|超かぐや姫ツクヨミ感謝祭ライブ映像付き上映|2027-01-01|",
+    "genre": "movies",
+    "title": "超かぐや姫！「ツクヨミ感謝祭」ライブ映像付き上映",
+    "date": "2027-01-01",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|どこよりも遠い場所にいる君へ|2027-01-02|",
+    "genre": "movies",
+    "title": "どこよりも遠い場所にいる君へ",
+    "date": "2027-01-02",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|劇場版響けユーフォニアム誓いのフィナーレ|2027-01-02|",
+    "genre": "movies",
+    "title": "劇場版 響け！ユーフォニアム～誓いのフィナーレ～",
+    "date": "2027-01-02",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|特別編響けユーフォニアムアンサンブルコンテスト|2027-01-04|",
+    "genre": "movies",
+    "title": "特別編 響け！ユーフォニアム～アンサンブルコンテスト～",
+    "date": "2027-01-04",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|我は宇宙人|2027-01-08|",
+    "genre": "movies",
+    "title": "我々は宇宙人",
+    "date": "2027-01-08",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|最終楽章響けユーフォニアム後編|2027-01-08|",
+    "genre": "movies",
+    "title": "最終楽章 響け！ユーフォニアム 後編",
+    "date": "2027-01-08",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "movies|機動戦士ガンダムseedfreedom特別版|2027-01-08|",
+    "genre": "movies",
+    "title": "機動戦士ガンダムSEED FREEDOM 特別版",
+    "date": "2027-01-08",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]

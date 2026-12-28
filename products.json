@@ -1,0 +1,225 @@
+[
+  {
+    "key": "products|ブシロード20周年記念アニバーサリーブック|2027-01-08|",
+    "genre": "products",
+    "title": "ブシロード20周年記念 アニバーサリーブック",
+    "date": "2027-01-08",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-11-16T23:59"
+    },
+    "sourceUrl": "https://bushiroad-works.com/bushiroad20thbook/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|少女歌劇レヴュースタァライトthemusical遙かなるエルドラドブシロードオンラインストア限定版bluray|2027-01-13|",
+    "genre": "products",
+    "title": "少女☆歌劇 レヴュースタァライト -The MUSICAL- 遙かなるエルドラド（ブシロード オンラインストア限定版）Blu-ray",
+    "date": "2027-01-13",
+    "status": "reserved",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://bushiroad.com/media/66f1364dc72db360",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|少女歌劇レヴュースタァライトthemusical遙かなるエルドラド通常版bluray|2027-01-13|",
+    "genre": "products",
+    "title": "少女☆歌劇 レヴュースタァライト -The MUSICAL- 遙かなるエルドラド（通常版）Blu-ray",
+    "date": "2027-01-13",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://revuestarlight.com/music/eldorado_normal/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoe8thシングルtrickandtreatきゃにめ盤|2027-01-27|",
+    "genre": "products",
+    "title": "harmoe 8thシングル「Trick and Treat」（きゃにめ盤）",
+    "date": "2027-01-27",
+    "status": "reserved",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://news.ponycanyon.co.jp/2026/12/128625",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoe8thシングルtrickandtreat初回限定盤|2027-01-27|",
+    "genre": "products",
+    "title": "harmoe 8thシングル「Trick and Treat」（初回限定盤）",
+    "date": "2027-01-27",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://news.ponycanyon.co.jp/2026/12/128625",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoe8thシングルtrickandtreat通常盤|2027-01-27|",
+    "genre": "products",
+    "title": "harmoe 8thシングル「Trick and Treat」（通常盤）",
+    "date": "2027-01-27",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://news.ponycanyon.co.jp/2026/12/128625",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|fc限定旅しよリュックproducedbyharmoe|2027-03-10|",
+    "genre": "products",
+    "title": "（FC限定）旅しよ！リュック ~produced by harmoe~",
+    "date": "2027-03-10",
+    "status": "reserved",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-12-13T23:59"
+    },
+    "sourceUrl": "https://canime.jp/product/BRZP000019371/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|東山奈央bestalbumnaobouthebest初回限定盤|2027-03-11|",
+    "genre": "products",
+    "title": "東山奈央 Best Album「Naobou -THE BEST-」（初回限定盤）",
+    "date": "2027-03-11",
+    "status": "candidate",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://toyamanao.com/discography/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|東山奈央bestalbumnaobouthebest通常盤|2027-03-11|",
+    "genre": "products",
+    "title": "東山奈央 Best Album「Naobou -THE BEST-」（通常盤）",
+    "date": "2027-03-11",
+    "status": "candidate",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://toyamanao.com/discography/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightアクリル色紙岩田陽葵ver小泉萌香ver||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” アクリル色紙（岩田陽葵ver.・小泉萌香ver.）",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightカラビナ付きミニポーチ||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” カラビナ付きミニポーチ",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightネオン風キーホルダー||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” ネオン風キーホルダー",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightブロマイドセット||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” ブロマイドセット",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightラバーバンド||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” ラバーバンド",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|harmoeconceptlivepagesofthenightロングtシャツlxl||",
+    "genre": "products",
+    "title": "harmoe Concept LIVE “Pages of the Night” ロングTシャツ（L・XL）",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|はるもえtheaterstageiiifc限定アクリルスタンド全2種||",
+    "genre": "products",
+    "title": "はるもえ theater stage Ⅲ 【FC限定】アクリルスタンド（全2種）",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|はるもえtheaterstageiiifc限定ビジュアルセット岩田陽葵ver小泉萌香ver||",
+    "genre": "products",
+    "title": "はるもえ theater stage Ⅲ 【FC限定】ビジュアルセット（岩田陽葵ver.・小泉萌香ver.）",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|はるもえtheaterstageiiifc限定卓上カレンダー20272028||",
+    "genre": "products",
+    "title": "はるもえ theater stage Ⅲ 【FC限定】卓上カレンダー 2027-2028",
+    "status": "considering",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe.jp/news/261216/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "products|大吟醸へきるの酒720ml特製風呂敷セット影打ちkageuchi||",
+    "genre": "products",
+    "title": "大吟醸へきるの酒720ml×特製風呂敷セット『影打ち -KAGEUCHI-』",
+    "status": "reserved",
+    "detailStatus": "unverified",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]

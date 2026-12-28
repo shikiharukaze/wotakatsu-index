@@ -1,0 +1,86 @@
+[
+  {
+    "key": "starlight|スタァライト九九組オーケストラライブstarrytales夜公演|2027-01-23|sgchallariake",
+    "genre": "starlight",
+    "title": "スタァライト九九組 オーケストラライブ“Starry Tales”（夜公演）",
+    "date": "2027-01-23",
+    "venue": "SGC HALL ARIAKE",
+    "status": "secured",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-12-14T23:59"
+    },
+    "sourceUrl": "https://revuestarlight.com/event/11130/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "starlight|スタァライト九九組オーケストラライブstarrytales昼公演|2027-01-23|sgchallariake",
+    "genre": "starlight",
+    "title": "スタァライト九九組 オーケストラライブ“Starry Tales”（昼公演）",
+    "date": "2027-01-23",
+    "venue": "SGC HALL ARIAKE",
+    "status": "secured",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-12-14T23:59"
+    },
+    "sourceUrl": "https://revuestarlight.com/event/11130/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "starlight|シークフェルト音楽学院中等部単独ライブreflection夜公演|2027-02-27|harevutai",
+    "genre": "starlight",
+    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」（夜公演）",
+    "date": "2027-02-27",
+    "venue": "harevutai",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://revuestarlight.com/event/11343/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "starlight|シークフェルト音楽学院中等部単独ライブreflection昼公演|2027-02-27|harevutai",
+    "genre": "starlight",
+    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」（昼公演）",
+    "date": "2027-02-27",
+    "venue": "harevutai",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://revuestarlight.com/event/11343/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "starlight|少女歌劇レヴュースタァライトthemusical新作舞台|2027-05-08/2027-05-16|天王洲銀河劇場",
+    "genre": "starlight",
+    "title": "少女☆歌劇 レヴュースタァライト -The MUSICAL- 新作舞台",
+    "date": "2027-05-08/2027-05-16",
+    "venue": "天王洲 銀河劇場",
+    "status": "attendance_planned",
+    "detailStatus": "unknown",
+    "sourceUrl": "https://revuestarlight.com/news/11352/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "starlight|ブシロード20周年記念ライブin横浜アリーナ|2027-06-12/2027-06-13|横浜アリーナ",
+    "genre": "starlight",
+    "title": "ブシロード20周年記念ライブ in 横浜アリーナ",
+    "date": "2027-06-12/2027-06-13",
+    "venue": "横浜アリーナ",
+    "status": "considering",
+    "detailStatus": "unknown",
+    "sourceUrl": "https://live.bushiroad-music.com/bushiroad_20thlive/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]

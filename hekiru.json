@@ -1,0 +1,50 @@
+[
+  {
+    "key": "hekiru|椎名へきるアコースティックライブ2027luminouswinterparty夜の部|2027-02-21|赤羽reny",
+    "genre": "hekiru",
+    "title": "椎名へきるアコースティックライブ2027「Luminous winter party」（夜の部）",
+    "date": "2027-02-21",
+    "venue": "赤羽 ReNY α",
+    "status": "secured",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-12-21T23:59",
+      "result": "2026-12-24T12:00",
+      "payment": "2026-12-29T23:59"
+    },
+    "sourceUrl": "https://www.shiina-hekiru.jp/information.php?id=630",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "hekiru|椎名へきるアコースティックライブ2027luminouswinterparty昼の部|2027-02-21|赤羽reny",
+    "genre": "hekiru",
+    "title": "椎名へきるアコースティックライブ2027「Luminous winter party」（昼の部）",
+    "date": "2027-02-21",
+    "venue": "赤羽 ReNY α",
+    "status": "secured",
+    "detailStatus": "confirmed",
+    "deadlines": {
+      "apply": "2026-12-21T23:59",
+      "result": "2026-12-24T12:00",
+      "payment": "2026-12-29T23:59"
+    },
+    "sourceUrl": "https://www.shiina-hekiru.jp/information.php?id=630",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "hekiru|椎名へきるfcツアーバスツアー|2027-04-17/2027-04-18|",
+    "genre": "hekiru",
+    "title": "椎名へきる FCツアー（バスツアー）",
+    "date": "2027-04-17/2027-04-18",
+    "status": "skipped",
+    "detailStatus": "unknown",
+    "sourceUrl": "https://www.shiina-hekiru.jp/information.php?id=631",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "key": "stardom|stardomdreamqueendom2026ppv配信|2026-12-29|ppv配信mystardom",
+    "genre": "stardom",
+    "title": "STARDOM DREAM QUEENDOM 2026（PPV配信）",
+    "date": "2026-12-29",
+    "venue": "PPV配信（My STARDOM）",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://wwr-stardom.com/news/20261229_ppv/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "stardom|ジャパンキャンピングカーショー2027presentsnewyearstars2027inkyoto|2027-01-09|kbsホール",
+    "genre": "stardom",
+    "title": "ジャパンキャンピングカーショー2027 presents NEW YEAR STARS 2027 in KYOTO",
+    "date": "2027-01-09",
+    "venue": "KBSホール",
+    "status": "secured",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://wwr-stardom.com/schedule/20270109_kyoto/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "stardom|stardomaward2026intakadanobabaday2いまスタ公開生配信配信|2027-01-24|youtube",
+    "genre": "stardom",
+    "title": "STARDOM AWARD 2026 in TAKADANOBABA Day2 〜いまスタ！公開生配信〜（配信）",
+    "date": "2027-01-24",
+    "venue": "YouTube",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://wwr-stardom.com/schedule/20270124_takadanobaba_imasta/",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "stardom|stardomsupremefightinosaka2027|2027-02-11|エディオンアリーナ大阪第1競技場",
+    "genre": "stardom",
+    "title": "STARDOM Supreme Fight in OSAKA 2027",
+    "date": "2027-02-11",
+    "venue": "エディオンアリーナ大阪 第１競技場",
+    "status": "skipped",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://wwr-stardom.com/schedule/20270211_osaka/",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]

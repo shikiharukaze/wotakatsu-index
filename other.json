@@ -1,0 +1,153 @@
+[
+  {
+    "key": "other|ブシロード新春大発表会2027|2027-01-08|配信プラットフォーム未発表",
+    "genre": "other",
+    "title": "ブシロード新春大発表会2027",
+    "date": "2027-01-08",
+    "venue": "配信（プラットフォーム未発表）",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://bushiroad.com/media/e3184d5b4cf88b4d",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|まほチャンネル|2027-01-26|ニコニコチャンネル",
+    "genre": "other",
+    "title": "まほチャンネル",
+    "date": "2027-01-26",
+    "venue": "ニコニコチャンネル",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://ch.nicovideo.jp/mahoch/live",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|東山奈央1stliverainbowat日本武道館youtube配信|2027-02-03|youtube東山奈央公式チャンネル",
+    "genre": "other",
+    "title": "東山奈央 1st LIVE「Rainbow」at 日本武道館（YouTube配信）",
+    "date": "2027-02-03",
+    "venue": "YouTube（東山奈央 公式チャンネル）",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://www.jvcmusic.co.jp/flyingdog/toyamanao/10th",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|東山奈央1sttourliveinfinityatパシフィコ横浜youtube配信|2027-02-06|youtube東山奈央公式チャンネル",
+    "genre": "other",
+    "title": "東山奈央 1st TOUR “LIVE Infinity” at パシフィコ横浜（YouTube配信）",
+    "date": "2027-02-06",
+    "venue": "YouTube（東山奈央 公式チャンネル）",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://www.jvcmusic.co.jp/flyingdog/toyamanao/10th",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|東山奈央5thanniversarytourwelcometomywonderlandatパシフィコ横浜youtube配信|2027-02-11|youtube東山奈央公式チャンネル",
+    "genre": "other",
+    "title": "東山奈央 5th ANNIVERSARY TOUR「Welcome to MY WONDERLAND」at パシフィコ横浜（YouTube配信）",
+    "date": "2027-02-11",
+    "venue": "YouTube（東山奈央 公式チャンネル）",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://www.jvcmusic.co.jp/flyingdog/toyamanao/10th",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|東山奈央10thannivfinalliveovertherainbowat日本武道館tv放送|2027-03-11|",
+    "genre": "other",
+    "title": "東山奈央 10th Anniv. Final Live『OVER THE RAINBOW at 日本武道館』（TV放送）",
+    "date": "2027-03-11",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://www.jvcmusic.co.jp/flyingdog/toyamanao/10th",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|舞台ガールズバンドクライ|2027-03-21/2027-03-28|サンシャイン劇場",
+    "genre": "other",
+    "title": "舞台『ガールズバンドクライ』",
+    "date": "2027-03-21/2027-03-28",
+    "venue": "サンシャイン劇場",
+    "status": "skipped",
+    "detailStatus": "unknown",
+    "deadlines": {
+      "apply": "2026-12-20T23:59",
+      "result": "2026-12-23T21:00"
+    },
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|舞台忘却バッテリーplay2東京公演|2027-04-09/2027-04-25|天王洲銀河劇場",
+    "genre": "other",
+    "title": "舞台『忘却バッテリー』PLAY2（東京公演）",
+    "date": "2027-04-09/2027-04-25",
+    "venue": "天王洲 銀河劇場",
+    "status": "skipped",
+    "detailStatus": "unknown",
+    "deadlines": {
+      "apply": "2027-01-06T23:59"
+    },
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|readingmusicalブラックジャック朝陽に墜ちる空|2027-04-23/2027-04-28|東京国際フォーラムホールc",
+    "genre": "other",
+    "title": "Reading Musical『ブラック・ジャック』-朝陽に墜ちる空-",
+    "date": "2027-04-23/2027-04-28",
+    "venue": "東京国際フォーラム ホールC",
+    "status": "skipped",
+    "detailStatus": "unknown",
+    "deadlines": {
+      "apply": "2027-01-11T23:59"
+    },
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|舞台忘却バッテリーplay2大阪公演|2027-05-01/2027-05-05|東京建物brilliahall箕面大ホール",
+    "genre": "other",
+    "title": "舞台『忘却バッテリー』PLAY2（大阪公演）",
+    "date": "2027-05-01/2027-05-05",
+    "venue": "東京建物 Brillia HALL 箕面 大ホール",
+    "status": "skipped",
+    "detailStatus": "unknown",
+    "deadlines": {
+      "apply": "2027-01-06T23:59"
+    },
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "other|京premiumlive2027|2027-12-24/2027-12-26|ロームシアター京都メインホール",
+    "genre": "other",
+    "title": "京 Premium Live 2027",
+    "date": "2027-12-24/2027-12-26",
+    "venue": "ロームシアター京都 メインホール",
+    "status": "considering",
+    "detailStatus": "unknown",
+    "sourceUrl": "https://miyako-premiumlive.jp",
+    "inApp": true,
+    "inVision": false,
+    "updatedAt": "2026-12-28T11:30:00+09:00"
+  }
+]
