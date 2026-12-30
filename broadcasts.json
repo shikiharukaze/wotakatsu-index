@@ -1,15 +1,5 @@
 [
   {
-    "key": "broadcasts|劇場版名探偵コナン黒鉄の魚影サブマリン|2026-12-28|",
-    "genre": "broadcasts",
-    "title": "劇場版 名探偵コナン 黒鉄の魚影（サブマリン）",
-    "date": "2026-12-28",
-    "detailStatus": "confirmed",
-    "inApp": false,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
-  },
-  {
     "key": "broadcasts|monliveangela|2026-12-29|",
     "genre": "broadcasts",
     "title": "M-ON! LIVE angela",
@@ -38,6 +28,26 @@
     "inApp": false,
     "inVision": true,
     "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "broadcasts|マリマリマリーのマリマリうまリー|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "マリマリマリーのマリマリうまリー",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|佐木とピーちゃんseason2|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "佐々木とピーちゃん Season2",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
   },
   {
     "key": "broadcasts|劇場版ソードアートオンラインプログレッシブ冥き夕闇のスケルツォ|2026-12-30|",
@@ -78,6 +88,76 @@
     "inApp": false,
     "inVision": true,
     "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "broadcasts|彼女の友達|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "彼女の友達",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|彼方から|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "彼方から",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|探偵はもう死んでいるseason2|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "探偵はもう、死んでいる。Season2",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|百妖譜第3期京師篇|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "百妖譜 第3期京師篇",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|紫禁御猫房紫禁城猫警備室|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "紫禁・御猫房～紫禁城猫警備室～",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|転生ゴブリンだけど質問ある|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "転生ゴブリンだけど質問ある？",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
+  },
+  {
+    "key": "broadcasts|魔法少女育成計画restart|2026-12-30|",
+    "genre": "broadcasts",
+    "title": "魔法少女育成計画restart",
+    "date": "2026-12-30",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T20:15:00+09:00"
   },
   {
     "key": "broadcasts|typemoonproject大晦日tvスペシャル2026|2026-12-31|",
