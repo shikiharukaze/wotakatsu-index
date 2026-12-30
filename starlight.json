@@ -32,6 +32,19 @@
     "updatedAt": "2026-12-28T11:30:00+09:00"
   },
   {
+    "key": "starlight|少女歌劇レヴュースタァライトコラボカフェstarlightvalentineincassolo|2027-01-30/2027-02-14|cassolo東京都港区新橋4丁目11新虎通りcore2階",
+    "genre": "starlight",
+    "title": "少女☆歌劇 レヴュースタァライト コラボカフェ「Starlight Valentine♡~in cassolo~」",
+    "date": "2027-01-30/2027-02-14",
+    "venue": "Cassolo（東京都港区新橋4丁目1−1 新虎通りCORE 2階）",
+    "status": "considering",
+    "detailStatus": "unknown",
+    "sourceUrl": "https://atfes.com/contents/1134853",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
     "key": "starlight|シークフェルト音楽学院中等部単独ライブreflection夜公演|2027-02-27|harevutai",
     "genre": "starlight",
     "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」（夜公演）",
@@ -67,8 +80,8 @@
     "detailStatus": "unknown",
     "sourceUrl": "https://revuestarlight.com/news/11352/",
     "inApp": true,
-    "inVision": false,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "starlight|ブシロード20周年記念ライブin横浜アリーナ|2027-06-12/2027-06-13|横浜アリーナ",
@@ -80,7 +93,7 @@
     "detailStatus": "unknown",
     "sourceUrl": "https://live.bushiroad-music.com/bushiroad_20thlive/",
     "inApp": true,
-    "inVision": false,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   }
 ]

@@ -1,23 +1,13 @@
 [
   {
-    "key": "topics|diary更新寒さが増しましたね12月27日|2026-12-27|",
+    "key": "topics|新日本白昼の惨劇shoが餅つき大会でyohを襲撃餅を強奪何ちゅう格好しとんじゃ|2026-12-27|",
     "genre": "topics",
-    "title": "DIARY更新：寒さが増しましたね（12月27日）",
+    "title": "【新日本】白昼の惨劇！ＳＨＯが餅つき大会でＹＯＨを襲撃＆餅を強奪「何ちゅう格好しとんじゃ！」",
     "date": "2026-12-27",
     "detailStatus": "confirmed",
     "inApp": false,
     "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
-  },
-  {
-    "key": "topics|新日本白昼の惨劇shoが餅つき大会でyohを襲撃し餅を強奪何ちゅう格好しとんじゃ|2026-12-27|",
-    "genre": "topics",
-    "title": "【新日本】白昼の惨劇！　ＳＨＯが餅つき大会でＹＯＨを襲撃し餅を強奪　「何ちゅう格好しとんじゃ！」",
-    "date": "2026-12-27",
-    "detailStatus": "confirmed",
-    "inApp": false,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "topics|新日本辻陽太が来年の目標に脱棚橋掲げるいつまでも頼っているわけにはいかない|2026-12-27|",
@@ -28,5 +18,45 @@
     "inApp": false,
     "inVision": true,
     "updatedAt": "2026-12-28T11:30:00+09:00"
+  },
+  {
+    "key": "topics|394年末年始のプロレスを大予習有田注目のカードはコレ1231noah全日本14新日本|2026-12-28|",
+    "genre": "topics",
+    "title": "#394【年末年始のプロレスを大予習!!】有田注目のカードはコレ!!【12.31NOAH＆全日本・1.4新日本】",
+    "date": "2026-12-28",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "topics|スターダムフワちゃんeveタッグ王座奪取に失敗超戦友zは継続|2026-12-29|",
+    "genre": "topics",
+    "title": "【スターダム】フワちゃんＥＶＥタッグ王座奪取に失敗　超戦友Ｚは継続",
+    "date": "2026-12-29",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "topics|スターダム儛島エマが悲願のハイスピード王座初戴冠水森由菜にダメ押しのスリングブレイド|2026-12-29|",
+    "genre": "topics",
+    "title": "【スターダム】儛島エマが悲願のハイスピード王座初戴冠　水森由菜にダメ押しのスリング・ブレイド",
+    "date": "2026-12-29",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "topics|新日本ウルフアロン14ドーム第1試合への思いaewに無関心の理由海外に行きたい気持ちはない|2026-12-29|",
+    "genre": "topics",
+    "title": "【新日本】ウルフアロン 1・4ドーム第１試合への思い＆AEWに〝無関心〟の理由「海外に行きたい気持ちはない」",
+    "date": "2026-12-29",
+    "detailStatus": "confirmed",
+    "inApp": false,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   }
 ]

@@ -1,21 +1,56 @@
 [
   {
-    "key": "harmoe|あるあるcityが東京クリスマスマーケットにyattekuruin新豊洲|2026-12-26|東京クリスマスマーケット2026in新豊洲",
+    "key": "harmoe|はるもえティーパーティー55|2026-12-29|はるもえroom",
     "genre": "harmoe",
-    "title": "あるあるCityが東京クリスマスマーケットにYATTEKURU！in 新豊洲",
-    "date": "2026-12-26",
-    "venue": "東京クリスマスマーケット2026 in 新豊洲",
-    "status": "skipped",
+    "title": "はるもえティーパーティー55",
+    "date": "2026-12-29",
+    "venue": "はるもえroom",
+    "status": "viewing_planned",
+    "detailStatus": "confirmed",
+    "sourceUrl": "https://harmoe-fc.jp/special_contents/?contents_id=1&id=420",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "harmoe|harmoe8thシングルtrickandtreat発売記念オンラインサイン会|2027-01-06|リミスタyoutubelive",
+    "genre": "harmoe",
+    "title": "harmoe 8thシングル「Trick and Treat」発売記念 オンラインサイン会",
+    "date": "2027-01-06",
+    "venue": "リミスタ YouTube Live",
+    "status": "viewing_planned",
+    "detailStatus": "unknown",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "harmoe|harmoe8thsingletrickandtreat発売記念フリーライブ特典お渡し会イオンモール幕張新都心|2027-01-10|イオンモール幕張新都心グランドモール1fグランドスクエア",
+    "genre": "harmoe",
+    "title": "harmoe 8th Single「Trick and Treat」発売記念フリーライブ＆特典お渡し会@イオンモール幕張新都心",
+    "date": "2027-01-10",
+    "venue": "イオンモール幕張新都心グランドモール1Fグランドスクエア",
+    "status": "considering",
     "detailStatus": "confirmed",
     "deadlines": {
-      "apply": "2026-12-16T23:59",
-      "result": "2026-12-17T00:00",
-      "payment": "2026-12-19T23:59"
+      "apply": "2027-01-04T23:59"
     },
-    "sourceUrl": "https://aruarucity.com/event/?act=Detail&mode=View&e_id=00002482",
+    "sourceUrl": "https://harmoe.jp/news/261221/",
     "inApp": true,
-    "inVision": false,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
+  },
+  {
+    "key": "harmoe|harmoe8thシングルtrickandtreat発売記念オンラインサイン会|2027-01-14|リミスタyoutubelive",
+    "genre": "harmoe",
+    "title": "harmoe 8thシングル「Trick and Treat」発売記念 オンラインサイン会",
+    "date": "2027-01-14",
+    "venue": "リミスタ YouTube Live",
+    "status": "viewing_planned",
+    "detailStatus": "unknown",
+    "inApp": true,
+    "inVision": true,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "harmoe|harmoeがyattekuru第1部|2027-03-06|あるあるcity7fホール",

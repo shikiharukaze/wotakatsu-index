@@ -145,15 +145,6 @@
     "lastCheckedAt": "2026-12-28"
   },
   {
-    "key": "broadcasts|映画おしりたんていシリアーティ|2027-01-02|",
-    "genre": "broadcasts",
-    "title": "映画おしりたんてい シリアーティ",
-    "missing": [
-      "credit"
-    ],
-    "lastCheckedAt": "2026-12-28"
-  },
-  {
     "key": "broadcasts|映画きかんしゃトーマスぼくのたいせつなともだち|2027-01-03|",
     "genre": "broadcasts",
     "title": "映画 きかんしゃトーマス ぼくのたいせつなともだち",
@@ -199,6 +190,15 @@
     "lastCheckedAt": "2026-12-28"
   },
   {
+    "key": "broadcasts|映画おしりたんていシリアーティ|2027-01-02|",
+    "genre": "broadcasts",
+    "title": "映画おしりたんてい シリアーティ",
+    "missing": [
+      "credit"
+    ],
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
     "key": "broadcasts|機動戦士ガンダムseedfreedom|2026-12-29|",
     "genre": "broadcasts",
     "title": "機動戦士ガンダムSEED FREEDOM",
@@ -206,6 +206,15 @@
       "credit"
     ],
     "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "key": "harmoe|harmoe8thシングルtrickandtreat発売記念オンラインサイン会|2027-01-14|リミスタyoutubelive",
+    "genre": "harmoe",
+    "title": "harmoe 8thシングル「Trick and Treat」発売記念 オンラインサイン会",
+    "missing": [
+      "image"
+    ],
+    "lastCheckedAt": "2026-12-30"
   },
   {
     "key": "hekiru|椎名へきるアコースティックライブ2027luminouswinterparty夜の部|2027-02-21|赤羽reny",
@@ -338,96 +347,6 @@
     "sourceUrl": "https://www.jvcmusic.co.jp/flyingdog/toyamanao/10th"
   },
   {
-    "key": "products|harmoeconceptlivepagesofthenightアクリル色紙岩田陽葵ver小泉萌香ver||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” アクリル色紙（岩田陽葵ver.・小泉萌香ver.）",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|harmoeconceptlivepagesofthenightカラビナ付きミニポーチ||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” カラビナ付きミニポーチ",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|harmoeconceptlivepagesofthenightネオン風キーホルダー||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” ネオン風キーホルダー",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|harmoeconceptlivepagesofthenightブロマイドセット||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” ブロマイドセット",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|harmoeconceptlivepagesofthenightラバーバンド||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” ラバーバンド",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|harmoeconceptlivepagesofthenightロングtシャツlxl||",
-    "genre": "products",
-    "title": "harmoe Concept LIVE “Pages of the Night” ロングTシャツ（L・XL）",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|はるもえtheaterstageiiifc限定アクリルスタンド全2種||",
-    "genre": "products",
-    "title": "はるもえ theater stage Ⅲ 【FC限定】アクリルスタンド（全2種）",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|はるもえtheaterstageiiifc限定ビジュアルセット岩田陽葵ver小泉萌香ver||",
-    "genre": "products",
-    "title": "はるもえ theater stage Ⅲ 【FC限定】ビジュアルセット（岩田陽葵ver.・小泉萌香ver.）",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
-    "key": "products|はるもえtheaterstageiiifc限定卓上カレンダー20272028||",
-    "genre": "products",
-    "title": "はるもえ theater stage Ⅲ 【FC限定】卓上カレンダー 2027-2028",
-    "missing": [
-      "image"
-    ],
-    "lastCheckedAt": "2026-12-28",
-    "sourceUrl": "https://harmoe.jp/news/261216/"
-  },
-  {
     "key": "starlight|シークフェルト音楽学院中等部単独ライブreflection夜公演|2027-02-27|harevutai",
     "genre": "starlight",
     "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」（夜公演）",
@@ -456,5 +375,15 @@
     ],
     "lastCheckedAt": "2026-12-28",
     "sourceUrl": "https://revuestarlight.com/event/11130/"
+  },
+  {
+    "key": "starlight|少女歌劇レヴュースタァライトコラボカフェstarlightvalentineincassolo|2027-01-30/2027-02-14|cassolo東京都港区新橋4丁目11新虎通りcore2階",
+    "genre": "starlight",
+    "title": "少女☆歌劇 レヴュースタァライト コラボカフェ「Starlight Valentine♡~in cassolo~」",
+    "missing": [
+      "image"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "sourceUrl": "https://atfes.com/contents/1134853"
   }
 ]

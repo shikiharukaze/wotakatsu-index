@@ -90,136 +90,112 @@
     "updatedAt": "2026-12-28T11:30:00+09:00"
   },
   {
-    "key": "products|東山奈央bestalbumnaobouthebest初回限定盤|2027-03-11|",
-    "genre": "products",
-    "title": "東山奈央 Best Album「Naobou -THE BEST-」（初回限定盤）",
-    "date": "2027-03-11",
-    "status": "candidate",
-    "detailStatus": "confirmed",
-    "sourceUrl": "https://toyamanao.com/discography/",
-    "inApp": true,
-    "inVision": false,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
-  },
-  {
-    "key": "products|東山奈央bestalbumnaobouthebest通常盤|2027-03-11|",
-    "genre": "products",
-    "title": "東山奈央 Best Album「Naobou -THE BEST-」（通常盤）",
-    "date": "2027-03-11",
-    "status": "candidate",
-    "detailStatus": "confirmed",
-    "sourceUrl": "https://toyamanao.com/discography/",
-    "inApp": true,
-    "inVision": false,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
-  },
-  {
     "key": "products|harmoeconceptlivepagesofthenightアクリル色紙岩田陽葵ver小泉萌香ver||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” アクリル色紙（岩田陽葵ver.・小泉萌香ver.）",
-    "status": "considering",
+    "status": "purchased",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|harmoeconceptlivepagesofthenightカラビナ付きミニポーチ||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” カラビナ付きミニポーチ",
-    "status": "considering",
+    "status": "purchased",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|harmoeconceptlivepagesofthenightネオン風キーホルダー||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” ネオン風キーホルダー",
-    "status": "considering",
+    "status": "purchased",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|harmoeconceptlivepagesofthenightブロマイドセット||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” ブロマイドセット",
-    "status": "considering",
+    "status": "skipped",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|harmoeconceptlivepagesofthenightラバーバンド||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” ラバーバンド",
-    "status": "considering",
+    "status": "skipped",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|harmoeconceptlivepagesofthenightロングtシャツlxl||",
     "genre": "products",
     "title": "harmoe Concept LIVE “Pages of the Night” ロングTシャツ（L・XL）",
-    "status": "considering",
+    "status": "purchased",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|はるもえtheaterstageiiifc限定アクリルスタンド全2種||",
     "genre": "products",
     "title": "はるもえ theater stage Ⅲ 【FC限定】アクリルスタンド（全2種）",
-    "status": "considering",
+    "status": "skipped",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|はるもえtheaterstageiiifc限定ビジュアルセット岩田陽葵ver小泉萌香ver||",
     "genre": "products",
     "title": "はるもえ theater stage Ⅲ 【FC限定】ビジュアルセット（岩田陽葵ver.・小泉萌香ver.）",
-    "status": "considering",
+    "status": "skipped",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|はるもえtheaterstageiiifc限定卓上カレンダー20272028||",
     "genre": "products",
     "title": "はるもえ theater stage Ⅲ 【FC限定】卓上カレンダー 2027-2028",
-    "status": "considering",
+    "status": "purchased",
     "detailStatus": "confirmed",
     "sourceUrl": "https://harmoe.jp/news/261216/",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   },
   {
     "key": "products|大吟醸へきるの酒720ml特製風呂敷セット影打ちkageuchi||",
     "genre": "products",
     "title": "大吟醸へきるの酒720ml×特製風呂敷セット『影打ち -KAGEUCHI-』",
-    "status": "reserved",
+    "status": "purchased",
     "detailStatus": "unverified",
     "inApp": true,
-    "inVision": true,
-    "updatedAt": "2026-12-28T11:30:00+09:00"
+    "inVision": false,
+    "updatedAt": "2026-12-30T04:15:00+09:00"
   }
 ]
